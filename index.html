@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>n EAST VILLAGE n & NinaNieve | 宇都宮市の古着・アメカジ・ハンドメイド</title>
+  <meta name="description" content="栃木県宇都宮市の古着屋「n EAST VILLAGE n & NinaNieve」。アメカジレプリカを中心に、レトロ古着・マイクロマクラメアクセサリーを販売。販売￥300〜・買取も実施中。">
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #1c1613;
+      --bg-card: #28201c;
+      --accent-red: #b83b2a;
+      --accent-gold: #d4a359;
+      --accent-mint: #7eb5a6;
+      --text-cream: #f4efe6;
+      --text-muted: #c2b8aa;
+      --border-vintage: #4a3c35;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+      background-color: var(--bg-dark);
+      /* レンガ調のダークな質感を表現する背景パターン */
+      background-image: 
+        linear-gradient(rgba(28, 22, 19, 0.88), rgba(28, 22, 19, 0.92)),
+        repeating-linear-gradient(0deg, transparent, transparent 24px, rgba(0,0,0,0.4) 25px),
+        repeating-linear-gradient(90deg, #3b1e16 0px, #3b1e16 48px, #2a140e 49px, #2a140e 50px);
+      color: var(--text-cream);
+      line-height: 1.8;
+      letter-spacing: 0.04em;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* ヘッダー・看板エリア */
+    header {
+      text-align: center;
+      padding: 60px 20px 50px;
+      border-bottom: 2px solid var(--border-vintage);
+      position: relative;
+    }
+
+    .badge-top {
+      display: inline-block;
+      background-color: var(--accent-red);
+      color: var(--text-cream);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 14px;
+      border-radius: 20px;
+      letter-spacing: 0.12em;
+      margin-bottom: 18px;
+      text-transform: uppercase;
+    }
+
+    .logo-title {
+      font-family: 'Cinzel', serif;
+      font-size: 2.3rem;
+      font-weight: 900;
+      line-height: 1.2;
+      color: #ffffff;
+      text-shadow: 2px 3px 0px rgba(0, 0, 0, 0.7);
+      margin-bottom: 8px;
+    }
+
+    .logo-title span.small-n {
+      font-size: 1.5rem;
+      vertical-align: top;
+      color: var(--accent-gold);
+    }
+
+    .logo-sub {
+      font-family: 'Cinzel', serif;
+      font-size: 1.25rem;
+      color: var(--accent-mint);
+      letter-spacing: 0.08em;
+      margin-bottom: 20px;
+    }
+
+    .tagline {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin: 0 auto 28px;
+    }
+
+    /* 入り口ハードルを下げるウェルカムバナー */
+    .welcome-sign {
+      display: inline-block;
+      background-color: var(--bg-card);
+      border: 2px dashed var(--accent-gold);
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 700;
+      color: var(--accent-gold);
+      font-size: 0.95rem;
+    }
+
+    .welcome-sign span {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--text-cream);
+      font-weight: 400;
+      margin-top: 2px;
+    }
+
+    /* セクション共通 */
+    section {
+      padding: 45px 0;
+      border-bottom: 1px solid var(--border-vintage);
+    }
+
+    h2 {
+      font-family: 'Cinzel', serif;
+      font-size: 1.5rem;
+      text-align: center;
+      color: var(--accent-gold);
+      margin-bottom: 6px;
+      letter-spacing: 0.1em;
+    }
+
+    .section-jp {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    /* 取扱ジャンルカード */
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 600px) {
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-vintage);
+      border-radius: 8px;
+      padding: 22px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      color: #ffffff;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card h3::before {
+      content: "★";
+      color: var(--accent-red);
+      font-size: 0.9rem;
+    }
+
+    .card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* 店舗情報テーブル */
+    .info-box {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-vintage);
+      border-radius: 8px;
+      padding: 24px;
+    }
+
+    .info-row {
+      display: flex;
+      flex-direction: column;
+      padding: 12px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+    }
+
+    @media (min-width: 500px) {
+      .info-row {
+        flex-direction: row;
+      }
+      .info-label {
+        width: 140px;
+        flex-shrink: 0;
+      }
+    }
+
+    .info-label {
+      font-weight: 700;
+      color: var(--accent-gold);
+      font-size: 0.9rem;
+    }
+
+    .info-value {
+      font-size: 0.92rem;
+      color: var(--text-cream);
+    }
+
+    /* Instagramボタン */
+    .cta-area {
+      text-align: center;
+      padding: 45px 0 30px;
+    }
+
+    .insta-btn {
+      display: inline-block;
+      background: linear-gradient(45deg, #b83b2a, #d46a38);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 15px 34px;
+      border-radius: 30px;
+      font-size: 1rem;
+      box-shadow: 0 4px 15px rgba(184, 59, 42, 0.4);
+      transition: transform 0.2s, opacity 0.2s;
+    }
+
+    .insta-btn:hover {
+      transform: translateY(-2px);
+      opacity: 0.92;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- ヘッダー -->
+    <header>
+      <div class="badge-top">Utsunomiya Vintage &amp; Handmade</div>
+      <h1 class="logo-title">
+        <span class="small-n">n</span> EAST VILLAGE <span class="small-n">n</span>
+      </h1>
+      <div class="logo-sub">&amp; NinaNieve</div>
+      <p class="tagline">
+        ニューヨーク・イーストヴィレッジの空気を感じる小さな隠れ家古着屋。<br>
+        こだわりのアメカジレプリカからレトロ古着、繊細なハンドメイドまで。
+      </p>
+      <div class="welcome-sign">
+        販売 ￥300から ／ お気軽にどうぞ！
+        <span>見るだけ・お散歩ついでのお立ち寄りも大歓迎です（買取も受付中）</span>
+      </div>
+    </header>
+
+    <!-- 取扱アイテム -->
+    <section>
+      <h2>LINEUP</h2>
+      <div class="section-jp">お店のラインナップ</div>
+      <div class="grid">
+        <div class="card">
+          <h3>アメカジレプリカ</h3>
+          <p>東洋エンタープライズやウエアハウスなど、生地や縫製にこだわった本格アメカジレプリカを中心に取り揃えています。</p>
+        </div>
+        <div class="card">
+          <h3>レトロ古着（メンズ・レディース）</h3>
+          <p>一点物のヴィンテージから、￥300〜宝探し感覚で楽しめる手頃なレトロ古着まで幅広く並んでいます。</p>
+        </div>
+        <div class="card">
+          <h3>NinaNieve マイクロマクラメ</h3>
+          <p>極細コードと天然石で一つひとつ丁寧に編み上げた、繊細なハンドメイドアクセサリー（ブレスレット・アンクレット等）。</p>
+        </div>
+        <div class="card">
+          <h3>古着の買取（BUY &amp; SELL）</h3>
+          <p>大切に着られていたアメカジ・ヴィンテージ・レトロ古着の買取も行っております。1点からお気軽にご相談ください。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 店舗情報 -->
+    <section>
+      <h2>SHOP INFO</h2>
+      <div class="section-jp">店舗案内</div>
+      <div class="info-box">
+        <div class="info-row">
+          <div class="info-label">店名</div>
+          <div class="info-value">n EAST VILLAGE n &amp; NinaNieve</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">エリア</div>
+          <div class="info-value">栃木県宇都宮市（※詳細な番地や目印をここに入力できます）</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">営業時間</div>
+          <div class="info-value">12:00 〜 20:00</div>
+        </div>
+        <div class="info-row">
+          <div class="info-label">Instagram</div>
+          <div class="info-value">@neast_villagen（新入荷・営業状況はストーリーズで発信中）</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram誘導 -->
+    <div class="cta-area">
+      <p style="margin-bottom: 16px; font-size: 0.9rem; color: var(--text-muted);">
+        最新の入荷情報や本日の営業状況はInstagramをご覧ください
+      </p>
+      <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="insta-btn">
+        Instagram（@neast_villagen）を見る
+      </a>
+    </div>
+
+    <footer>
+      &copy; n EAST VILLAGE n &amp; NinaNieve. All Rights Reserved.
+    </footer>
+  </div>
+
+</body>
+</html>
